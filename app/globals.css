@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fafaf9;
+  --foreground: #1c1917;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-mono: Consolas, monospace;
+}
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+input, select, textarea { color: #1c1917; background: white; }
+label { color: #57534e; }
